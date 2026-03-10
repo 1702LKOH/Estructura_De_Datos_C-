@@ -1,0 +1,64 @@
+# depslib dependency file v1.0
+1647485296 source:c:\users\usuario\desktop\estructuras de datos c++\program1\arrayslistas\main.cpp
+	<iostream>
+	"LinkedList.h"
+	"List.h"
+	<cstdlib>
+	<time.h>
+
+1647456551 c:\users\usuario\desktop\estructuras de datos c++\program1\arrayslistas\include\arraylist.h
+	"List.h"
+	<stdexcept>
+	<iostream>
+
+1647452637 c:\users\usuario\desktop\estructuras de datos c++\program1\arrayslistas\include\list.h
+
+1647485550 c:\users\usuario\desktop\estructuras de datos c++\program1\arrayslistas\include\linkedlist.h
+	"List.h"
+	"Node.h"
+	<stdexcept>
+	<iostream>
+
+1647487666 c:\users\usuario\desktop\estructuras de datos c++\program1\arrayslistas\include\node.h
+
+1647923609 source:c:\users\acer\dropbox\mi pc (laptop-fi9ppqjc)\documents\estructuras_de_datos_c++\arrayslistas\arrayslistas\main.cpp
+	<iostream>
+	"LinkedList.h"
+	"List.h"
+	<cstdlib>
+	<time.h>
+
+1648062301 source:c:\users\acer\dropbox\mi pc (laptop-fi9ppqjc)\documents\estructuras_de_datos_c++\arrayslistas franciny\arrayslistas\main.cpp
+	<iostream>
+	"include/LinkedList.h"
+	"include/List.h"
+	<cstdlib>
+	<time.h>
+
+1648062301 c:\users\acer\dropbox\mi pc (laptop-fi9ppqjc)\documents\estructuras_de_datos_c++\arrayslistas franciny\arrayslistas\include\linkedlist.h
+	"List.h"
+	"Node.h"
+	<stdexcept>
+	<iostream>
+
+1648062301 c:\users\acer\dropbox\mi pc (laptop-fi9ppqjc)\documents\estructuras_de_datos_c++\arrayslistas franciny\arrayslistas\include\list.h
+
+1648062301 c:\users\acer\dropbox\mi pc (laptop-fi9ppqjc)\documents\estructuras_de_datos_c++\arrayslistas franciny\arrayslistas\include\node.h
+
+1648165406 source:c:\users\usuario\documents\arrayslistas\arrayslistas\main.cpp
+	<iostream>
+	"include/LinkedList.h"
+	"include/List.h"
+	<cstdlib>
+	<time.h>
+
+1648177164 c:\users\usuario\documents\arrayslistas\arrayslistas\include\linkedlist.h
+	"List.h"
+	"Node.h"
+	<stdexcept>
+	<iostream>
+
+1648062302 c:\users\usuario\documents\arrayslistas\arrayslistas\include\list.h
+
+1648062302 c:\users\usuario\documents\arrayslistas\arrayslistas\include\node.h
+
